@@ -8,7 +8,7 @@
 
 ### 2. Songs
  * Logged in user has a list of all of their music on their home page
- * Logged in user can add their own music via a url
+ * Logged in user can add their own music via url
  * Logged in user can edit their own music
  * Logged in user can delete their own music
 
