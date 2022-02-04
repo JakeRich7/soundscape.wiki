@@ -29,6 +29,7 @@
 ### 6. Likes
  * Logged in user can like (and remove like) from their own songs
 
-
+### 7. Cloudinary Custom Music Files
+ * Logged in user can add music from their own computer
 
 
