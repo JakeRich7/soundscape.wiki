@@ -1,4 +1,3 @@
-# Feature List 
  Soundscape is a place for people to manage their music
 
 ### Account signup and login
