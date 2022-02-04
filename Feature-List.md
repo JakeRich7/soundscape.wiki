@@ -30,6 +30,6 @@
  * Logged in user can like (and remove like) from their own songs
 
 ### 7. AWS/Cloudinary
- * Logged in user can add music from their own computer
+ * Logged in user can also add music from their own computer
 
 
