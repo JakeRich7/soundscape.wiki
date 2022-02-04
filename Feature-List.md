@@ -1,6 +1,6 @@
  Soundscape is a place for people to manage their music
 
-##Prerequisites:
+## Prerequisites:
 ### 1. Account signup and login
  * Users can sign up, log in, and log out
  * Users can use a demo log in
