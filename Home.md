@@ -6,7 +6,7 @@ This is a clone of Soundcloud.
 Schema of the PostgreSQL database
 
 ## [Feature List](https://github.com/JakeRich7/soundscape/wiki/Feature-List)
-Feature list
+MVP Feature list
 
 
 
