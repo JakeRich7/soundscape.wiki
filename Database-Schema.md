@@ -15,7 +15,7 @@
 | user_id | integer | not null, foreign key |
 | url | string | not null |
 | title | string | not null |
-| liked | boolean | not null |
+| favorite | boolean | not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 
