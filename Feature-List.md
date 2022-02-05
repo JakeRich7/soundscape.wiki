@@ -12,15 +12,15 @@
  * Logged in user can edit their own music
  * Logged in user can delete their own music
 
-### 3. Playing songs continuously
- * Logged in user can play music
-   * Music will play indefinitely, and all songs will repeat, until stopped
-
-### 4. Comments
+### 3. Comments
  * Logged in user can see a list of comments on their own songs
  * Logged in user can comment on their own songs
  * Logged in user can edit their comments
  * Logged in user can delete their comments
+
+### 4. Playing songs continuously
+ * Logged in user can play music
+   * Music will play indefinitely, and all songs will repeat, until stopped
 
 ## Bonus Features:
 ### 5. Wave Forms
