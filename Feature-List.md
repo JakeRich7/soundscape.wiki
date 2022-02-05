@@ -11,6 +11,7 @@
  * Logged in user can add their own music via url
  * Logged in user can edit their own music
  * Logged in user can delete their own music
+ * Logged in user can play all music
 
 ### 3. Comments
  * Logged in user can see a list of comments on all songs
