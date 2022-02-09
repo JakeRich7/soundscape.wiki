@@ -21,7 +21,7 @@
 
 ### 4. Playing songs continuously
  * Logged in user can play music
-   * Music will play indefinitely, and all songs will repeat, until stopped
+   * All music will play automatically, and will stop when last song is over
 
 ## Bonus Features:
 ### 5. Wave Forms
