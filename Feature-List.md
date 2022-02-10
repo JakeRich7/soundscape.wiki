@@ -24,9 +24,6 @@
    * All music will play automatically, and will stop when last song is over
 
 ## Bonus Features:
-### 5. Wave Forms
- * While songs are playing, matching waveforms reflect music dynamics
-
 ### 6. Likes
  * Logged in user can like (and remove like) from their own songs
 
